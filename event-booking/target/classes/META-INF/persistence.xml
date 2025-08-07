@@ -1,0 +1,14 @@
+<persistence>
+    <persistence-unit name="eventPU">
+        <class>com.example.eventbooking.entity.User</class>
+        <class>com.example.eventbooking.entity.Event</class>
+        <class>com.example.eventbooking.entity.Registration</class>
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/event-booking"/>
+            <property name="jakarta.persistence.jdbc.user" value="postgres"/>
+            <property name="jakarta.persistence.jdbc.password" value="AD03609440"/>
+            <property name="hibernate.hbm2ddl.auto" value="create"/>
+        </properties>
+    </persistence-unit>
+</persistence>

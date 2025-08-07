@@ -1,0 +1,6 @@
+com\example\eventbooking\controllers\AuthController.class
+com\example\eventbooking\dto\UserRegisterDto.class
+com\example\eventbooking\HelloApplication.class
+com\example\eventbooking\HelloResource.class
+com\example\eventbooking\controllers\EventController.class
+com\example\eventbooking\dto\UserLoginDto.class
